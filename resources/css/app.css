@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.clean-card {
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.clean-input {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    color: #1F2937;
+}
+
+.clean-btn {
+    background-color: #3B82F6;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.clean-btn:hover {
+    background-color: #2563EB;
+}
+
+/* Override dark mode to force light theme as requested */
+.dark .clean-card {
+    background-color: #F9FAFB;
+    border-color: #E5E7EB;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #1F2937;
+}
